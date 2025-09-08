@@ -2,3 +2,4 @@ PyQt6
 transformers 
 iopaint 
 opencv-python-headless
+huggingface_hub==0.25.2
